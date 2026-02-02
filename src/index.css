@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+html,
+body {
+  min-height: 100vh;
+  background-color: var(--secondary);
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0px;
+  margin: 0px;
+}
+
+:root {
+  --primary: #DEAA79;
+  --secondary: #659287;
+}
+
+body {
+  width: 100%;
+  min-height: 100vh;
+}
+p{
+    padding: 10px;
+}
+p a{
+  color: white;
+}

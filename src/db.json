@@ -1,0 +1,46 @@
+{
+  "posts": [
+    {
+      "image": "https://loremflickr.com/640/480/web,html?lock=37",
+      "description": "ddsd"
+    },
+    {
+      "title": "x",
+      "image": "https://loremflickr.com/640/480/web,html?lock=59",
+      "description": "e",
+      "id": "b6d0"
+    }
+  ],
+  "comments": [
+    {
+      "id": "1",
+      "postId": null,
+      "body": "Harika bir başlangıç eğitimi, teşekkürler!",
+      "userId": 1
+    },
+    {
+      "id": "2",
+      "postId": null,
+      "body": "HTML etiketlerini çok net anlattınız.",
+      "userId": 1
+    },
+    {
+      "id": "3",
+      "postId": null,
+      "body": "React hooklarını sonunda anladım.",
+      "userId": 1
+    },
+    {
+      "id": "4",
+      "postId": null,
+      "body": "Spring Boot konfigürasyonları biraz karışık ama faydalı.",
+      "userId": 1
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "username": "MarmaraOgrenci"
+    }
+  ]
+}

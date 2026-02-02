@@ -1,0 +1,232 @@
+
+.Navbar{
+    width: 100%;
+    color: white;
+    height: 70px;
+  
+    
+}
+.Header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    height: 100%;
+    width: 100%;
+    align-items: center;
+}
+ul{
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-left: 30px;
+    gap: 30px;
+
+}
+li{
+    list-style-type: none;
+    cursor: pointer;
+    font-size: 23px;
+}
+li a{
+    text-decoration: none;
+    color: white;
+    padding: 5px;
+}
+.active{
+    background-color: var(--primary);
+    border-bottom: 1px solid white;
+    border-radius: 8px;
+    
+}
+.main{
+    max-width: 1200px;
+    margin: 40px auto;
+
+}
+
+span{
+    font-size: 30px;
+}
+p{
+    padding-top: 15px;
+    color: white;
+}
+#main-layout{
+    padding: 20px;
+    background-color: rgba(0,0, 0, 0.2);
+    border-radius: 15px;
+}
+#help-layout{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin: 20px auto;
+}
+.link{
+    display: flex;
+    gap: 15px;
+}
+.link a{
+    text-align: center;
+    padding: 10px;
+    border: 2px solid white;
+    border-radius: 6px;
+    text-decoration: none;
+    color: white;
+}
+#faq .question{
+    background-color: rgba(0,0,0, 0.3);
+    border-radius: 15px;
+    padding: 20px;
+    margin: 20px auto;
+}
+.comment{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 30px;
+}
+.comment form{
+    align-items: center;
+    display: flex;
+    gap: 20px;
+}
+.comment form .input{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-align: center;
+}
+.comment form .input input,textarea{
+    outline: none;
+    width: 150px;
+}
+.comment form .input input{
+    height: 30px;
+}
+.comment form .input textarea{
+    padding: 3px;
+    height: 50px;
+}
+button{
+    background-color:var(--primary);
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 15px;
+    height: 40px;
+    width: 100px;
+    border-color: white;
+    border-style: solid;
+    
+}
+.Course-flex{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.Course-Box{
+    border: 1px solid white;
+    border-radius: 10px;
+    padding: 10px;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+.Course-Box img{
+    width: 400px;
+    height: 300px;
+}
+.Course-Box .right-container{
+   display: flex;
+   flex-direction: column;
+   gap: 10px;
+}
+
+.Course-Box .right-container h2{
+    margin-bottom: 15px;
+
+}
+.Course-Box .right-container a{
+    border-radius: 5px;
+    width: 100px;
+    height: 40px;
+    font-size: 20px;
+    color: white;
+    text-decoration: none;
+    line-height: 40px;
+    text-align: center;
+    background-color: var(--primary);
+}
+.Course-flex h1{
+    margin-bottom: 15px;
+}
+.container-details{
+    display: flex;
+    gap: 15px;
+    margin: 20px auto;
+
+}
+.container-details img{
+    width: 400px;
+    height: 300px;
+}
+.right-box{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.icons{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+.icons-details{
+   display: flex;
+   gap: 5px;
+   align-items: center;
+}
+.links{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.Course-form{
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    padding: 20px;
+    gap: 20px;
+
+}
+.Course-form .input{
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 10px;
+}
+.Course-form .input input{
+    outline: none;
+    width: 100%;
+    max-width: 600px;
+    height: 40px;
+    color: black;
+}
+.Course-form .input textarea{
+    outline: none;
+    max-width: 600px;
+    width: 100%;
+    height: 60px;
+}
+.links button{
+    width: 100px;
+    height: 40px;
+    text-align: center;
+  border:none;
+  font-size: 20px;
+  padding: 10px;
+}
+.error{
+    color: red;
+}
